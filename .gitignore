@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# 数据集 (体积大, 不纳入版本控制)
+data/piraeus/*.csv
+data/piraeus_raw/
+data/*/.cache/
+
+# 模型权重与推理产物
+*.pt
+*.pth
+*.safetensors
+decoder_adapter/
+briefings.json
+eval_results.pt
+realtime_results.json
+scaler.json
+
+# 环境
+.env
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db
